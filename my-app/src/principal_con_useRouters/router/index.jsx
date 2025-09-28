@@ -1,10 +1,10 @@
 import { createBrowserRouter } from "react-router-dom";
 import SiteLayout from "../../central de rutas/layouts/SiteLayout.jsx";
-import Inicio from "../pages/Inicio.jsx";
-import Nosotros from "../pages/Nosotros.jsx";
-import Servicios from "../pages/Servicios.jsx";
-import Contactanos from "../pages/Contactanos.jsx";
-import NotFound from "../pages/NotFound.jsx";
+import Inicio from "@pages/Inicio.jsx";
+import Nosotros from "@pages/Nosotros.jsx";
+import Servicios from "@pages/Servicios.jsx";
+import Contactanos from "@pages/Contactanos.jsx";
+import NotFound from "@pages/NotFound.jsx";
 
 function RouterError() {
   return (
